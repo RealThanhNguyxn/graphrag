@@ -1,0 +1,4 @@
+{
+  "type": "patch",
+  "description": "Do not include system messages in conversation history answers."
+}
